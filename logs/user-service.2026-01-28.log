@@ -1,0 +1,260 @@
+2026-01-28 10:05:03.350 WARN  [:] [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12h15m9s569ms899µs700ns).
+2026-01-28 10:06:13.579 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:11:13.590 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:16:13.595 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:21:13.597 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:26:13.611 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:31:13.620 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:36:13.624 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:41:13.640 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:46:13.656 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:51:13.663 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 10:56:13.665 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:01:13.679 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:06:13.684 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:11:13.700 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:16:13.702 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:21:13.707 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:26:13.713 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:31:13.717 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:36:13.727 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:39:25.148 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-01-28 11:39:25.186 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application USER-SERVICE with eureka with status DOWN
+2026-01-28 11:39:25.187 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1769580565187, current=DOWN, previous=UP]
+2026-01-28 11:39:25.188 INFO  [:] [DiscoveryClient-InstanceInfoReplicator-%d] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081: registering service...
+2026-01-28 11:39:25.218 INFO  [:] [DiscoveryClient-InstanceInfoReplicator-%d] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081 - registration status: 204
+2026-01-28 11:39:25.275 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-28 11:39:25.288 INFO  [:] [tomcat-shutdown] o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-01-28 11:39:25.507 INFO  [:] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-28 11:39:25.516 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2026-01-28 11:39:25.608 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-28 11:39:25.663 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-28 11:39:25.716 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-28 11:39:25.758 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-01-28 11:39:28.772 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-01-28 11:39:28.858 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081 - deregister  status: 200
+2026-01-28 11:39:28.860 INFO  [:] [RMI TCP Connection(445)-127.0.0.1] c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-01-28 11:40:14.257 INFO  [:] [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-01-28 11:40:14.524 INFO  [:] [main] c.e.demo.UserServiceApplication - Starting UserServiceApplication using Java 17.0.12 with PID 24112 (C:\Users\mps\Documents\personal\MicroServicesGpt\user-service\target\classes started by mps in C:\Users\mps\Documents\personal\MicroServicesGpt\user-service)
+2026-01-28 11:40:14.527 INFO  [:] [main] c.e.demo.UserServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-28 11:40:18.497 INFO  [:] [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-28 11:40:19.017 INFO  [:] [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 485 ms. Found 1 JPA repository interface.
+2026-01-28 11:40:19.668 INFO  [:] [main] o.s.cloud.context.scope.GenericScope - BeanFactory id=0e174d6f-0feb-3e46-a0c8-fffa88e5c800
+2026-01-28 11:40:20.981 INFO  [:] [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-01-28 11:40:21.057 INFO  [:] [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-01-28 11:40:21.064 INFO  [:] [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-28 11:40:21.065 INFO  [:] [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2026-01-28 11:40:21.447 INFO  [:] [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-28 11:40:21.448 INFO  [:] [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6724 ms
+2026-01-28 11:40:23.898 INFO  [:] [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-28 11:40:24.145 INFO  [:] [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.36.Final
+2026-01-28 11:40:24.273 INFO  [:] [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-28 11:40:25.120 INFO  [:] [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-28 11:40:25.234 INFO  [:] [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-28 11:40:26.153 INFO  [:] [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3b95fce9
+2026-01-28 11:40:26.161 INFO  [:] [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-28 11:40:26.638 INFO  [:] [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-28 11:40:29.781 INFO  [:] [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-28 11:40:29.988 INFO  [:] [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-28 11:40:31.143 WARN  [:] [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-28 11:40:34.159 INFO  [:] [main] o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2026-01-28 11:40:34.322 WARN  [:] [main] o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-01-28 11:40:34.363 INFO  [:] [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 2 endpoints beneath base path '/actuator'
+2026-01-28 11:40:34.667 INFO  [:] [main] o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-01-28 11:40:34.733 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-01-28 11:40:34.745 INFO  [:] [main] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:40:34.774 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-01-28 11:40:34.775 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-01-28 11:40:34.775 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-01-28 11:40:34.775 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-01-28 11:40:34.776 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-01-28 11:40:34.777 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-01-28 11:40:34.778 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-01-28 11:40:35.550 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-01-28 11:40:35.554 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-01-28 11:40:35.560 INFO  [:] [main] c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-01-28 11:40:35.567 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1769580635564 with initial instances count: 0
+2026-01-28 11:40:35.577 INFO  [:] [main] o.s.c.n.e.s.EurekaServiceRegistry - Registering application USER-SERVICE with eureka with status UP
+2026-01-28 11:40:35.579 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1769580635579, current=UP, previous=STARTING]
+2026-01-28 11:40:35.583 INFO  [:] [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-01-28 11:40:35.583 INFO  [:] [DiscoveryClient-InstanceInfoReplicator-%d] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081: registering service...
+2026-01-28 11:40:35.643 INFO  [:] [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-01-28 11:40:35.646 INFO  [:] [main] o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8081
+2026-01-28 11:40:35.721 INFO  [:] [DiscoveryClient-InstanceInfoReplicator-%d] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081 - registration status: 204
+2026-01-28 11:40:36.329 INFO  [:] [main] c.e.demo.UserServiceApplication - Started UserServiceApplication in 24.585 seconds (process running for 29.622)
+2026-01-28 11:40:37.442 INFO  [:] [RMI TCP Connection(8)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-28 11:40:37.442 INFO  [:] [RMI TCP Connection(8)-127.0.0.1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-28 11:40:37.448 INFO  [:] [RMI TCP Connection(8)-127.0.0.1] o.s.web.servlet.DispatcherServlet - Completed initialization in 6 ms
+2026-01-28 11:41:05.558 INFO  [:] [DiscoveryClient-CacheRefreshExecutor-%d] c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-01-28 11:41:05.558 INFO  [:] [DiscoveryClient-CacheRefreshExecutor-%d] c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-01-28 11:41:05.558 INFO  [:] [DiscoveryClient-CacheRefreshExecutor-%d] c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-01-28 11:41:05.558 INFO  [:] [DiscoveryClient-CacheRefreshExecutor-%d] c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-01-28 11:41:05.558 INFO  [:] [DiscoveryClient-CacheRefreshExecutor-%d] c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-01-28 11:41:05.558 INFO  [:] [DiscoveryClient-CacheRefreshExecutor-%d] c.netflix.discovery.DiscoveryClient - Application version is -1: false
+2026-01-28 11:41:05.558 INFO  [:] [DiscoveryClient-CacheRefreshExecutor-%d] c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-01-28 11:41:05.584 INFO  [:] [DiscoveryClient-CacheRefreshExecutor-%d] c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-01-28 11:45:34.788 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:45:52.691 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-01-28 11:45:52.692 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application USER-SERVICE with eureka with status DOWN
+2026-01-28 11:45:52.692 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1769580952692, current=DOWN, previous=UP]
+2026-01-28 11:45:52.693 INFO  [:] [DiscoveryClient-InstanceInfoReplicator-%d] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081: registering service...
+2026-01-28 11:45:52.698 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-28 11:45:52.700 INFO  [:] [tomcat-shutdown] o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8081"]
+2026-01-28 11:45:52.710 INFO  [:] [DiscoveryClient-InstanceInfoReplicator-%d] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081 - registration status: 204
+2026-01-28 11:45:52.802 INFO  [:] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-28 11:45:52.803 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8081"]
+2026-01-28 11:45:52.816 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-28 11:45:52.819 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-28 11:45:52.832 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-01-28 11:45:52.852 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2026-01-28 11:45:55.853 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] c.netflix.discovery.DiscoveryClient - Unregistering ...
+2026-01-28 11:45:55.872 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081 - deregister  status: 200
+2026-01-28 11:45:55.872 INFO  [:] [RMI TCP Connection(17)-127.0.0.1] c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2026-01-28 11:46:03.842 INFO  [:] [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-01-28 11:46:04.023 INFO  [:] [main] c.e.demo.UserServiceApplication - Starting UserServiceApplication using Java 17.0.12 with PID 30140 (C:\Users\mps\Documents\personal\MicroServicesGpt\user-service\target\classes started by mps in C:\Users\mps\Documents\personal\MicroServicesGpt\user-service)
+2026-01-28 11:46:04.025 INFO  [:] [main] c.e.demo.UserServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-01-28 11:46:07.328 INFO  [:] [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-28 11:46:07.990 INFO  [:] [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 618 ms. Found 1 JPA repository interface.
+2026-01-28 11:46:08.733 INFO  [:] [main] o.s.cloud.context.scope.GenericScope - BeanFactory id=2cd86bc6-e61f-3773-bf84-0c70ff6b03c4
+2026-01-28 11:46:10.268 INFO  [:] [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-01-28 11:46:10.331 INFO  [:] [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-01-28 11:46:10.337 INFO  [:] [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-01-28 11:46:10.338 INFO  [:] [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.49]
+2026-01-28 11:46:10.592 INFO  [:] [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-01-28 11:46:10.593 INFO  [:] [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6437 ms
+2026-01-28 11:46:14.381 INFO  [:] [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-28 11:46:14.645 INFO  [:] [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.36.Final
+2026-01-28 11:46:14.790 INFO  [:] [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-01-28 11:46:16.023 INFO  [:] [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-28 11:46:16.180 INFO  [:] [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-01-28 11:46:17.195 INFO  [:] [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@726e29d
+2026-01-28 11:46:17.203 INFO  [:] [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-01-28 11:46:17.616 INFO  [:] [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-28 11:46:21.380 INFO  [:] [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-28 11:46:21.620 INFO  [:] [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-28 11:46:23.023 WARN  [:] [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-28 11:46:26.727 INFO  [:] [main] o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2026-01-28 11:46:26.867 WARN  [:] [main] o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-01-28 11:46:26.891 INFO  [:] [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+2026-01-28 11:46:27.248 INFO  [:] [main] o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2026-01-28 11:46:27.339 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2026-01-28 11:46:27.356 INFO  [:] [main] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:46:27.392 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2026-01-28 11:46:27.393 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2026-01-28 11:46:27.394 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2026-01-28 11:46:27.395 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Application is null : false
+2026-01-28 11:46:27.395 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2026-01-28 11:46:27.396 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2026-01-28 11:46:27.396 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2026-01-28 11:46:28.521 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - The response status is 200
+2026-01-28 11:46:28.529 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2026-01-28 11:46:28.535 INFO  [:] [main] c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-01-28 11:46:28.542 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1769580988538 with initial instances count: 1
+2026-01-28 11:46:28.555 INFO  [:] [main] o.s.c.n.e.s.EurekaServiceRegistry - Registering application USER-SERVICE with eureka with status UP
+2026-01-28 11:46:28.557 INFO  [:] [main] c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1769580988557, current=UP, previous=STARTING]
+2026-01-28 11:46:28.562 INFO  [:] [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-01-28 11:46:28.562 INFO  [:] [DiscoveryClient-InstanceInfoReplicator-%d] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081: registering service...
+2026-01-28 11:46:28.620 INFO  [:] [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-01-28 11:46:28.624 INFO  [:] [main] o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8081
+2026-01-28 11:46:28.693 INFO  [:] [DiscoveryClient-InstanceInfoReplicator-%d] c.netflix.discovery.DiscoveryClient - DiscoveryClient_USER-SERVICE/localhost:user-service:8081 - registration status: 204
+2026-01-28 11:46:29.317 INFO  [:] [main] c.e.demo.UserServiceApplication - Started UserServiceApplication in 26.907 seconds (process running for 28.683)
+2026-01-28 11:46:30.068 INFO  [:] [RMI TCP Connection(9)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-28 11:46:30.069 INFO  [:] [RMI TCP Connection(9)-127.0.0.1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-01-28 11:46:30.077 INFO  [:] [RMI TCP Connection(9)-127.0.0.1] o.s.web.servlet.DispatcherServlet - Completed initialization in 6 ms
+2026-01-28 11:51:27.408 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 11:56:27.421 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:01:27.422 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:06:27.437 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:11:27.451 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:16:27.462 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:21:27.474 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:26:27.477 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:31:27.484 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:36:27.486 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:41:27.498 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:46:27.504 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:51:27.515 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 12:56:27.524 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:01:27.532 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:06:27.546 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:11:27.548 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:16:27.563 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:21:27.565 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:26:27.570 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:31:27.572 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:36:27.579 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:41:27.581 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:46:27.598 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:51:27.601 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 13:56:27.607 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:01:27.610 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:06:27.611 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:11:27.617 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:16:27.620 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:21:27.627 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:26:27.634 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:31:27.638 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:36:27.649 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:41:27.650 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:46:27.655 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:51:27.656 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 14:56:27.671 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:01:27.687 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:06:27.688 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:11:28.216 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:16:28.265 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:21:28.267 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:26:28.273 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:31:28.276 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:36:28.279 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:41:28.281 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:46:28.297 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:51:28.306 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 15:56:28.315 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:01:28.325 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:06:28.326 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:11:28.334 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:16:28.341 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:21:28.342 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:26:28.352 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:31:28.360 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:36:28.369 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:41:28.377 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:46:28.391 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:51:28.404 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 16:56:28.417 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 17:01:28.419 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 17:06:28.424 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 17:11:28.429 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 17:16:28.431 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 17:21:28.435 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 17:43:18.313 WARN  [:] [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m55s454ms847µs).
+2026-01-28 17:43:53.804 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 17:48:53.815 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 17:53:53.823 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 17:58:53.829 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:03:53.833 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:08:53.845 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:13:53.851 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:18:53.854 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:23:53.859 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:28:53.868 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:33:53.874 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:38:53.890 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:43:53.904 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 18:48:53.916 INFO  [:] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2026-01-28 21:49:49.472 WARN  [:] [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h30s130ms720µs900ns).
